@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil Profesional - Dionisio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+        header {
+            background-color: #0a66c2;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        section {
+            padding: 30px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0a66c2;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0a66c2;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dionisio Gaytán Tirado</h1>
+    <p>Estudiante de Preparatoria | Interés en Ciencia, Tecnología y Desarrollo Personal</p>
+</header>
+
+<section>
+    <h2>Acerca de mí</h2>
+    <p>
+        Soy estudiante de preparatoria en México con interés en el aprendizaje constante y el desarrollo personal.
+        Me gusta investigar temas relacionados con la ciencia y la tecnología, especialmente sobre inventores como Thomas Edison,
+        ya que me inspiran a ser creativo y constante en mis metas.
+    </p>
+    <p>
+        Me considero responsable, comprometido y con buena disposición para trabajar en equipo.
+        Disfruto el fútbol, los videojuegos y entrenar en casa, actividades que me ayudan a desarrollar disciplina.
+    </p>
+</section>
+
+<section>
+    <h2>Educación</h2>
+    <p><strong>Preparatoria</strong> – México (2023 - Actualidad)</p>
+    <ul>
+        <li>Participación en proyectos académicos y exposiciones.</li>
+        <li>Elaboración de investigaciones y mapas mentales.</li>
+        <li>Desarrollo de habilidades de análisis y redacción.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Habilidades</h2>
+    <ul>
+        <li>Trabajo en equipo</li>
+        <li>Responsabilidad</li>
+        <li>Comunicación escrita</li>
+        <li>Organización</li>
+        <li>Uso básico de herramientas digitales</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Intereses</h2>
+    <ul>
+        <li>Ciencia y tecnología</li>
+        <li>Innovación</li>
+        <li>Desarrollo personal</li>
+        <li>Fútbol</li>
+        <li>Videojuegos</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Contacto: dionisio@email.com</p>
+</footer>
+
+</body>
+</html>
